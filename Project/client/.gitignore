@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+node_modules/
+../src/CMakeFiles/
+../src/CMakeCache.txt
+../src/Makefile
+../src/cmake_install.cmake
+../src/backend
